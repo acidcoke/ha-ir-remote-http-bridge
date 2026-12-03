@@ -43,9 +43,11 @@ def test_parse_maker_url_invalid():
 
 def test_builtin_definitions(tmp_path, caplog):
     definitions = load_definitions(tmp_path)
-    assert set(definitions) == {"eizo_fr19", "fireplace_heater"}
+    assert set(definitions) == {"eizo_fr19", "fireplace_heater", "marantz_rc028sr"}
     assert len(definitions["eizo_fr19"].buttons) == 15
     assert len(definitions["fireplace_heater"].buttons) == 11
+    assert len(definitions["marantz_rc028sr"].buttons) == 40
+    assert definitions["marantz_rc028sr"].media_player["mute"] == "mute"
     # every button of the JSON exists in the SVG
     assert "has no data-button" not in caplog.text
     assert not list(BUILTIN_DIR.glob("*.xml"))

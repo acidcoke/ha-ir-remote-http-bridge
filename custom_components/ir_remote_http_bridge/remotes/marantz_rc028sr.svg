@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 420" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <defs>
+    <linearGradient id="rc-face" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141415"/>
+      <stop offset="0.5" stop-color="#202022"/>
+      <stop offset="1" stop-color="#141415"/>
+    </linearGradient>
+  </defs>
+  <rect x="44" y="4" width="122" height="412" rx="12" fill="#b4b7ba"/>
+  <rect x="47.5" y="7.5" width="115" height="405" rx="9" fill="url(#rc-face)"/>
+  <text x="140" y="17" font-size="4.4" fill="#e6e6e6" pointer-events="none">POWER</text>
+  <g data-button="sleep">
+    <title>Sleep</title>
+    <rect x="105" y="21" width="20" height="10" rx="5" fill="#55575a"/>
+    <text x="115" y="27.44" font-size="4" fill="#eee">SLEEP</text>
+  </g>
+  <g data-button="power">
+    <title>Power</title>
+    <rect x="131" y="19" width="18" height="14" rx="5" fill="#e0234e"/>
+    <path d="M137.6 23.4a4 4 0 1 0 4.8 0M140 21.6v4.2" fill="none" stroke="#7a0a22" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+  <rect x="53" y="39" width="104" height="84" rx="6" fill="none" stroke="#6b6d70" stroke-width="0.8"/>
+  <g data-button="input_cbl_sat">
+    <title>CBL/SAT</title>
+    <rect x="57.5" y="45" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="72" y="53.55" font-size="4.3" fill="#4a4a4a">CBL/SAT</text>
+  </g>
+  <g data-button="input_media_player">
+    <title>Media Player</title>
+    <rect x="90.5" y="45" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="105" y="51.29" font-size="4.3" fill="#4a4a4a">MEDIA</text>
+    <text x="105" y="55.81" font-size="4.3" fill="#4a4a4a">PLAYER</text>
+  </g>
+  <g data-button="input_bluray">
+    <title>Blu-ray/DVD</title>
+    <rect x="123.5" y="45" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="138" y="51.29" font-size="4.3" fill="#4a4a4a">Blu-ray/</text>
+    <text x="138" y="55.81" font-size="4.3" fill="#4a4a4a">DVD</text>
+  </g>
+  <g data-button="input_game">
+    <title>Game</title>
+    <rect x="57.5" y="64" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="72" y="72.55" font-size="4.3" fill="#4a4a4a">GAME</text>
+  </g>
+  <g data-button="input_aux">
+    <title>AUX</title>
+    <rect x="90.5" y="64" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="105" y="72.55" font-size="4.3" fill="#4a4a4a">AUX</text>
+  </g>
+  <g data-button="input_tuner">
+    <title>Tuner</title>
+    <rect x="123.5" y="64" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="138" y="72.55" font-size="4.3" fill="#4a4a4a">TUNER</text>
+  </g>
+  <g data-button="input_usb">
+    <title>iPod/USB</title>
+    <rect x="57.5" y="83" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="72" y="91.55" font-size="4.3" fill="#4a4a4a">iPod/USB</text>
+  </g>
+  <g data-button="input_tv_audio">
+    <title>TV Audio</title>
+    <rect x="90.5" y="83" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="105" y="91.55" font-size="4.3" fill="#4a4a4a">TV AUDIO</text>
+  </g>
+  <g data-button="input_cd">
+    <title>CD</title>
+    <rect x="123.5" y="83" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="138" y="91.55" font-size="4.3" fill="#4a4a4a">CD</text>
+  </g>
+  <g data-button="input_online_music">
+    <title>Online Music</title>
+    <rect x="57.5" y="102" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="72" y="108.29" font-size="4.3" fill="#4a4a4a">ONLINE</text>
+    <text x="72" y="112.81" font-size="4.3" fill="#4a4a4a">MUSIC</text>
+  </g>
+  <g data-button="input_bluetooth">
+    <title>Bluetooth</title>
+    <rect x="90.5" y="102" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="105" y="110.55" font-size="4.3" fill="#4a4a4a">Bluetooth</text>
+  </g>
+  <g data-button="input_internet_radio">
+    <title>Internet Radio</title>
+    <rect x="123.5" y="102" width="29" height="14" rx="7" fill="#d6d4ce"/>
+    <text x="138" y="108.29" font-size="4.3" fill="#4a4a4a">INTERNET</text>
+    <text x="138" y="112.81" font-size="4.3" fill="#4a4a4a">RADIO</text>
+  </g>
+  <text x="105" y="137" font-size="4.4" fill="#e6e6e6" pointer-events="none">ECO</text>
+  <g data-button="channel_up">
+    <title>Channel / Page +</title>
+    <circle cx="72" cy="148" r="10" fill="#3a3b3d"/>
+    <path d="M69.12 149.98L72 145.66L74.88 149.98z" fill="#e8e8e8"/>
+  </g>
+  <g data-button="eco">
+    <title>Eco</title>
+    <circle cx="105" cy="146" r="6" fill="#1aa58f"/>
+    <path d="M101.8 149.2c-.6-4.2 2.2-6.8 6.4-6.6.4 4.2-2.2 6.9-6.4 6.6z" fill="#e8f5f2"/>
+  </g>
+  <g data-button="volume_up">
+    <title>Volume +</title>
+    <circle cx="138" cy="148" r="10" fill="#d6d4ce"/>
+    <path d="M135.12 149.98L138 145.66L140.88 149.98z" fill="#333"/>
+  </g>
+  <text x="72" y="163.5" font-size="4.4" fill="#e6e6e6" pointer-events="none">CH / PAGE</text>
+  <text x="105" y="163.5" font-size="4.4" fill="#e6e6e6" pointer-events="none">MUTE</text>
+  <text x="138" y="163.5" font-size="4.4" fill="#e6e6e6" pointer-events="none">VOLUME</text>
+  <g data-button="channel_down">
+    <title>Channel / Page −</title>
+    <circle cx="72" cy="178" r="10" fill="#3a3b3d"/>
+    <path d="M69.12 176.02L72 180.34L74.88 176.02z" fill="#e8e8e8"/>
+  </g>
+  <g data-button="mute">
+    <title>Mute</title>
+    <circle cx="105" cy="178" r="7.5" fill="#d6d4ce"/>
+    <path d="M100.6 176.6h1.6l2.2-1.8v6.4l-2.2-1.8h-1.6z" fill="none" stroke="#333" stroke-width="0.7" stroke-linejoin="round"/>
+    <path d="M106.2 176.4l3 3.2M109.2 176.4l-3 3.2" stroke="#333" stroke-width="0.7" stroke-linecap="round"/>
+  </g>
+  <g data-button="volume_down">
+    <title>Volume −</title>
+    <circle cx="138" cy="178" r="10" fill="#d6d4ce"/>
+    <path d="M135.12 176.02L138 180.34L140.88 176.02z" fill="#333"/>
+  </g>
+  <text x="70" y="196" font-size="4.4" fill="#e6e6e6" pointer-events="none">INFO</text>
+  <text x="140" y="196" font-size="4.4" fill="#e6e6e6" pointer-events="none">OPTION</text>
+  <g data-button="info">
+    <title>Info</title>
+    <circle cx="70" cy="206" r="7.5" fill="#d6d4ce"/>
+  </g>
+  <g data-button="option">
+    <title>Option</title>
+    <circle cx="140" cy="206" r="7.5" fill="#d6d4ce"/>
+  </g>
+  <circle cx="105" cy="236" r="27.5" fill="#2b2c2e"/>
+  <g data-button="up">
+    <title>Up</title>
+    <path d="M87.32 218.32A25 25 0 0 1 122.68 218.32L114.55 226.45A13.5 13.5 0 0 0 95.45 226.45z" fill="#d6d4ce" stroke="#2b2c2e" stroke-width="1.6"/>
+    <path d="M-1.6 1.2L0-1.4 1.6 1.2z" fill="#333" transform="translate(105 216.5) rotate(0)"/>
+  </g>
+  <g data-button="right">
+    <title>Right</title>
+    <path d="M122.68 218.32A25 25 0 0 1 122.68 253.68L114.55 245.55A13.5 13.5 0 0 0 114.55 226.45z" fill="#d6d4ce" stroke="#2b2c2e" stroke-width="1.6"/>
+    <path d="M-1.6 1.2L0-1.4 1.6 1.2z" fill="#333" transform="translate(124.5 236) rotate(90)"/>
+  </g>
+  <g data-button="down">
+    <title>Down</title>
+    <path d="M122.68 253.68A25 25 0 0 1 87.32 253.68L95.45 245.55A13.5 13.5 0 0 0 114.55 245.55z" fill="#d6d4ce" stroke="#2b2c2e" stroke-width="1.6"/>
+    <path d="M-1.6 1.2L0-1.4 1.6 1.2z" fill="#333" transform="translate(105 255.5) rotate(180)"/>
+  </g>
+  <g data-button="left">
+    <title>Left</title>
+    <path d="M87.32 253.68A25 25 0 0 1 87.32 218.32L95.45 226.45A13.5 13.5 0 0 0 95.45 245.55z" fill="#d6d4ce" stroke="#2b2c2e" stroke-width="1.6"/>
+    <path d="M-1.6 1.2L0-1.4 1.6 1.2z" fill="#333" transform="translate(85.5 236) rotate(270)"/>
+  </g>
+  <g data-button="enter">
+    <title>Enter</title>
+    <circle cx="105" cy="236" r="11.5" fill="#d6d4ce" stroke="#2b2c2e" stroke-width="1.2"/>
+    <text x="105" y="237.58" font-size="4.4" fill="#4a4a4a">ENTER</text>
+  </g>
+  <text x="70" y="268" font-size="4.4" fill="#e6e6e6" pointer-events="none">BACK</text>
+  <text x="140" y="268" font-size="4.4" fill="#e6e6e6" pointer-events="none">SETUP</text>
+  <g data-button="back">
+    <title>Back</title>
+    <circle cx="70" cy="278" r="7.5" fill="#d6d4ce"/>
+  </g>
+  <g data-button="setup">
+    <title>Setup</title>
+    <circle cx="140" cy="278" r="7.5" fill="#d6d4ce"/>
+  </g>
+  <text x="72" y="299" font-size="4.4" fill="#e6e6e6" pointer-events="none">TUNE −</text>
+  <text x="138" y="299" font-size="4.4" fill="#e6e6e6" pointer-events="none">TUNE +</text>
+  <g data-button="previous">
+    <title>Previous / Tune −</title>
+    <rect x="59" y="302.5" width="26" height="13" rx="6.5" fill="#3a3b3d"/>
+    <path d="M66.8 306.6v4.8M72 306.6l-4.2 2.4 4.2 2.4zM76.4 306.6l-4.2 2.4 4.2 2.4z" fill="#e8e8e8" stroke="#e8e8e8" stroke-width="0.6" stroke-linejoin="round"/>
+  </g>
+  <g data-button="play_pause">
+    <title>Play / Pause</title>
+    <rect x="92" y="302.5" width="26" height="13" rx="6.5" fill="#3a3b3d"/>
+    <path d="M99.6 306.4l4.4 2.6-4.4 2.6z" fill="#e8e8e8"/>
+    <path d="M106.4 306.4v5.2M109.2 306.4v5.2" stroke="#e8e8e8" stroke-width="1.3"/>
+  </g>
+  <g data-button="next">
+    <title>Next / Tune +</title>
+    <rect x="125" y="302.5" width="26" height="13" rx="6.5" fill="#3a3b3d"/>
+    <path d="M143.2 306.6v4.8M138 306.6l4.2 2.4-4.2 2.4zM133.6 306.6l4.2 2.4-4.2 2.4z" fill="#e8e8e8" stroke="#e8e8e8" stroke-width="0.6" stroke-linejoin="round"/>
+  </g>
+  <path d="M56 329.5v-1.5h30M154 329.5v-1.5h-30" fill="none" stroke="#9a9c9f" stroke-width="0.6"/>
+  <text x="105" y="331" font-size="4.4" fill="#e6e6e6" pointer-events="none">SMART SELECT</text>
+  <g data-button="smart_select_1">
+    <title>Smart Select 1</title>
+    <rect x="53.5" y="335" width="22" height="12" rx="6" fill="#d6d4ce"/>
+    <text x="64.5" y="343.16" font-size="6" fill="#4a4a4a">1</text>
+  </g>
+  <g data-button="smart_select_2">
+    <title>Smart Select 2</title>
+    <rect x="80.5" y="335" width="22" height="12" rx="6" fill="#d6d4ce"/>
+    <text x="91.5" y="343.16" font-size="6" fill="#4a4a4a">2</text>
+  </g>
+  <g data-button="smart_select_3">
+    <title>Smart Select 3</title>
+    <rect x="107.5" y="335" width="22" height="12" rx="6" fill="#d6d4ce"/>
+    <text x="118.5" y="343.16" font-size="6" fill="#4a4a4a">3</text>
+  </g>
+  <g data-button="smart_select_4">
+    <title>Smart Select 4</title>
+    <rect x="134.5" y="335" width="22" height="12" rx="6" fill="#d6d4ce"/>
+    <text x="145.5" y="343.16" font-size="6" fill="#4a4a4a">4</text>
+  </g>
+  <path d="M56 359.5v-1.5h30M154 359.5v-1.5h-30" fill="none" stroke="#9a9c9f" stroke-width="0.6"/>
+  <text x="105" y="361" font-size="4.4" fill="#e6e6e6" pointer-events="none">SOUND MODE</text>
+  <text x="64.5" y="370" font-size="4.2" fill="#e6e6e6" pointer-events="none">MOVIE</text>
+  <g data-button="sound_movie">
+    <title>Sound Mode: Movie</title>
+    <rect x="53.5" y="372.5" width="22" height="11" rx="5.5" fill="#25917f"/>
+  </g>
+  <text x="91.5" y="370" font-size="4.2" fill="#e6e6e6" pointer-events="none">MUSIC</text>
+  <g data-button="sound_music">
+    <title>Sound Mode: Music</title>
+    <rect x="80.5" y="372.5" width="22" height="11" rx="5.5" fill="#d81f4c"/>
+  </g>
+  <text x="118.5" y="370" font-size="4.2" fill="#e6e6e6" pointer-events="none">GAME</text>
+  <g data-button="sound_game">
+    <title>Sound Mode: Game</title>
+    <rect x="107.5" y="372.5" width="22" height="11" rx="5.5" fill="#2a8bc6"/>
+  </g>
+  <text x="145.5" y="370" font-size="4.2" fill="#e6e6e6" pointer-events="none">PURE</text>
+  <g data-button="sound_pure">
+    <title>Sound Mode: Pure</title>
+    <rect x="134.5" y="372.5" width="22" height="11" rx="5.5" fill="#f2a72e"/>
+  </g>
+</svg>
