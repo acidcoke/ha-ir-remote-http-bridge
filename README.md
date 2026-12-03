@@ -12,7 +12,7 @@ angesprochen über die **Maker API**.
 - Zusätzlich gibt es pro Taste eine `button`-Entität sowie Mediaplayer bzw. Schalter – für Automationen, Skripte und Alexa.
 - Eigene Fernbedienungen lassen sich mit einer **SVG-Datei + JSON-Definition** hinzufügen.
 
-Mitgeliefert: **EIZO FR-19** und eine **Kamin-/Heizlüfter-Fernbedienung**.
+Mitgeliefert: **EIZO FR-19**, **Marantz RC028SR** (AV-Receiver) und eine **Kamin-/Heizlüfter-Fernbedienung**.
 
 ## Installation (HACS)
 
@@ -59,9 +59,10 @@ Die Integration legt Entitäten an, die du wie alle anderen für Alexa freigibst
 (Home Assistant Cloud: Einstellungen → Sprachassistenten → Alexa → Entitäten freigeben; bei der manuellen
 Alexa-Skill-Einrichtung über `alexa: smart_home: filter:`). Danach in der Alexa-App „Geräte suchen“.
 
-- **Mediaplayer** (`media_player.<name>`, z. B. beim EIZO FR-19): benannt wie die Fernbedienung –
+- **Mediaplayer** (`media_player.<name>`, beim EIZO FR-19 und Marantz RC028SR): benannt wie die Fernbedienung –
   „Alexa, schalte *Monitor* ein“, „Alexa, mach *Monitor* lauter / leiser“, „… um 3 lauter“.
   Jeder Schritt sendet einmal die Lauter- bzw. Leiser-Taste.
+  Beim Marantz zusätzlich „Alexa, schalte *Receiver* stumm“.
 - **Schalter** (`switch.<name>`, z. B. beim Kamin): Ein/Aus – „Alexa, schalte *Kamin* ein“.
 - **Tasten** (`button.<name>_<taste>`): Jede Taste erscheint in Alexa als Szene –
   „Alexa, aktiviere *Monitor Menu*“. Für angenehmere Sprachbefehle der Entität in Home Assistant einen
